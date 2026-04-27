@@ -1,0 +1,153 @@
+/* Analytics Styles */
+
+.analytics-charts-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+}
+
+.analytics-chart-card {
+    overflow: visible;
+}
+
+.analytics-chart-card .card-body {
+    padding: var(--space-4);
+}
+
+.college-analytics-section {
+    margin-top: var(--space-6);
+}
+
+.college-analytics-divider {
+    padding: var(--space-4) 0;
+    margin-bottom: var(--space-6);
+    border-top: 2px solid var(--color-gray-200);
+}
+
+.college-analytics-divider h2 {
+    font-size: var(--font-size-xl);
+    font-weight: 600;
+    color: var(--color-gray-900);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+/* Dashboard Charts Row (reused in college dashboard) */
+.dashboard-charts-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-6);
+    margin-bottom: var(--space-6);
+}
+
+.chart-card {
+    overflow: visible;
+}
+
+.chart-card .card-body {
+    padding: var(--space-4);
+}
+
+/* Recommendation Summary Cards */
+.recommendation-summary-cards {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    justify-content: center;
+}
+
+.rec-summary-card {
+    background: var(--color-white);
+    border-radius: var(--radius-lg);
+    border: 1px solid var(--color-gray-200);
+    border-left: 4px solid;
+    padding: var(--space-5);
+    box-shadow: var(--shadow-xs);
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow var(--transition-normal);
+}
+
+.rec-summary-card:hover {
+    box-shadow: var(--shadow-sm);
+}
+
+.rec-summary-count {
+    font-size: var(--font-size-2xl);
+    font-weight: 700;
+    line-height: 1;
+}
+
+.rec-summary-label {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-600);
+    font-weight: 500;
+    margin-top: var(--space-1);
+}
+
+.rec-summary-pct {
+    font-size: var(--font-size-xs);
+    color: var(--color-gray-400);
+    margin-top: var(--space-1);
+}
+
+/* Performance Circle */
+.performance-circle-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-6);
+}
+
+.performance-circle {
+    position: relative;
+    width: 160px;
+    height: 160px;
+}
+
+.performance-circle svg {
+    transform: rotate(-90deg);
+}
+
+.performance-circle-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.performance-circle-value {
+    font-size: var(--font-size-3xl);
+    font-weight: 800;
+    color: var(--color-gray-900);
+    line-height: 1;
+}
+
+.performance-circle-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-gray-500);
+    margin-top: 2px;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+
+    .analytics-charts-row,
+    .dashboard-charts-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .recommendation-summary-cards {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .rec-summary-card {
+        flex: 1 1 100px;
+    }
+}

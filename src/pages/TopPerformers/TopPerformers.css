@@ -1,0 +1,423 @@
+/* ============================================
+   Top Performers Styles
+   ============================================ */
+
+/* --- Filter Panel --- */
+.tp-filters {
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    margin-bottom: var(--space-6);
+    box-shadow: var(--shadow-sm);
+}
+
+.tp-filter-group label {
+    display: block;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-gray-700);
+    margin-bottom: var(--space-2);
+}
+
+.tp-batches-section {
+    margin-bottom: var(--space-5);
+}
+
+.tp-batches-section > label {
+    display: block;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    color: var(--color-gray-700);
+    margin-bottom: var(--space-3);
+}
+
+.tp-batches-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.tp-batches-empty {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-4);
+    color: var(--color-gray-400);
+    font-size: var(--font-size-sm);
+    font-style: italic;
+}
+
+.tp-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-gray-100);
+}
+
+.tp-btn-rank {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: linear-gradient(135deg, #7c3aed, #a855f7) !important;
+    border: none !important;
+}
+
+.tp-btn-rank:hover:not(:disabled) {
+    background: linear-gradient(135deg, #6d28d9, #9333ea) !important;
+    box-shadow: 0 4px 14px rgba(124, 58, 237, 0.35);
+}
+
+.tp-selected-count {
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-500);
+}
+
+/* --- Summary Stats --- */
+.tp-summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+}
+
+.tp-stat {
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--radius-lg);
+    padding: var(--space-4) var(--space-5);
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    box-shadow: var(--shadow-xs);
+    transition: box-shadow var(--transition-normal), transform var(--transition-normal);
+}
+
+.tp-stat:hover {
+    box-shadow: var(--shadow-sm);
+    transform: translateY(-1px);
+}
+
+.tp-stat-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.tp-stat-icon--blue {
+    background: rgba(37, 99, 235, 0.1);
+    color: #2563eb;
+}
+
+.tp-stat-icon--green {
+    background: rgba(5, 150, 105, 0.1);
+    color: #059669;
+}
+
+.tp-stat-icon--purple {
+    background: rgba(124, 58, 237, 0.1);
+    color: #7c3aed;
+}
+
+.tp-stat-icon--gold {
+    background: rgba(217, 119, 6, 0.1);
+    color: #d97706;
+}
+
+.tp-stat-value {
+    font-size: var(--font-size-2xl);
+    font-weight: 800;
+    line-height: 1;
+    color: var(--color-gray-900);
+    margin-bottom: 2px;
+}
+
+.tp-stat-label {
+    font-size: var(--font-size-xs);
+    color: var(--color-gray-500);
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+/* --- Top 3 Podium --- */
+.tp-podium {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+    margin-bottom: var(--space-6);
+}
+
+.tp-podium-card {
+    background: var(--color-white);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: transform var(--transition-normal), box-shadow var(--transition-normal);
+}
+
+.tp-podium-card:hover {
+    transform: translateY(-3px);
+}
+
+.tp-podium-card--rank1 {
+    border: 2px solid #FFD700;
+    box-shadow: 0 4px 20px rgba(255, 215, 0, 0.2);
+    background: linear-gradient(135deg, #FFFBEB, #FEF3C7, #FFFFFF);
+}
+
+.tp-podium-card--rank1:hover {
+    box-shadow: 0 8px 30px rgba(255, 215, 0, 0.3);
+}
+
+.tp-podium-card--rank2 {
+    border: 2px solid #C0C0C0;
+    box-shadow: 0 4px 20px rgba(192, 192, 192, 0.2);
+    background: linear-gradient(135deg, #F8FAFC, #F1F5F9, #FFFFFF);
+}
+
+.tp-podium-card--rank2:hover {
+    box-shadow: 0 8px 30px rgba(192, 192, 192, 0.3);
+}
+
+.tp-podium-card--rank3 {
+    border: 2px solid #CD7F32;
+    box-shadow: 0 4px 20px rgba(205, 127, 50, 0.15);
+    background: linear-gradient(135deg, #FFF7ED, #FED7AA, #FFFFFF);
+}
+
+.tp-podium-card--rank3:hover {
+    box-shadow: 0 8px 30px rgba(205, 127, 50, 0.25);
+}
+
+.tp-podium-rank {
+    margin-bottom: var(--space-3);
+}
+
+.tp-podium-card--rank1 .tp-podium-rank {
+    color: #D97706;
+}
+
+.tp-podium-card--rank2 .tp-podium-rank {
+    color: #94A3B8;
+}
+
+.tp-podium-card--rank3 .tp-podium-rank {
+    color: #CD7F32;
+}
+
+.tp-podium-name {
+    font-size: var(--font-size-lg);
+    font-weight: 700;
+    color: var(--color-gray-900);
+    margin-bottom: 2px;
+}
+
+.tp-podium-email {
+    font-size: var(--font-size-xs);
+    color: var(--color-gray-400);
+    margin-bottom: var(--space-3);
+}
+
+.tp-podium-score {
+    font-size: var(--font-size-3xl, 2rem);
+    font-weight: 800;
+    line-height: 1;
+    margin-bottom: 4px;
+}
+
+.tp-podium-card--rank1 .tp-podium-score {
+    color: #D97706;
+}
+
+.tp-podium-card--rank2 .tp-podium-score {
+    color: #64748B;
+}
+
+.tp-podium-card--rank3 .tp-podium-score {
+    color: #CD7F32;
+}
+
+.tp-podium-label {
+    font-size: var(--font-size-xs);
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--color-gray-500);
+    font-weight: 500;
+    margin-bottom: var(--space-2);
+}
+
+.tp-podium-batches {
+    font-size: 11px;
+    color: var(--color-gray-400);
+    padding-top: var(--space-2);
+    border-top: 1px solid var(--color-gray-100);
+}
+
+/* --- Table Styles --- */
+.tp-table .tp-rank-cell {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.rank-icon--gold {
+    color: #D97706;
+}
+
+.rank-icon--silver {
+    color: #94A3B8;
+}
+
+.rank-icon--bronze {
+    color: #CD7F32;
+}
+
+.rank-number {
+    font-weight: 700;
+    font-size: var(--font-size-sm);
+    color: var(--color-gray-500);
+    font-variant-numeric: tabular-nums;
+}
+
+.tp-row-top--1 td {
+    background: rgba(255, 215, 0, 0.05) !important;
+}
+
+.tp-row-top--2 td {
+    background: rgba(192, 192, 192, 0.05) !important;
+}
+
+.tp-row-top--3 td {
+    background: rgba(205, 127, 50, 0.04) !important;
+}
+
+.tp-batches-cell {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    justify-content: center;
+}
+
+.tp-batch-tag {
+    display: inline-block;
+    padding: 2px 8px;
+    background: var(--color-gray-100);
+    border-radius: var(--radius-full);
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--color-gray-600);
+    white-space: nowrap;
+}
+
+/* Score cells */
+.tp-score {
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+.tp-score--na {
+    color: var(--color-gray-300);
+    font-weight: 400;
+    font-style: italic;
+}
+
+.tp-score--high {
+    color: #059669;
+}
+
+.tp-score--mid {
+    color: #2563eb;
+}
+
+.tp-score--low {
+    color: #dc2626;
+}
+
+/* Performance Tier Badges */
+.tp-tier-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: var(--radius-full);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+}
+
+.tier--excellent {
+    background: rgba(5, 150, 105, 0.1);
+    color: #059669;
+}
+
+.tier--good {
+    background: rgba(37, 99, 235, 0.1);
+    color: #2563eb;
+}
+
+.tier--average {
+    background: rgba(217, 119, 6, 0.1);
+    color: #d97706;
+}
+
+.tier--poor {
+    background: rgba(220, 38, 38, 0.1);
+    color: #dc2626;
+}
+
+.tier--na {
+    background: var(--color-gray-100);
+    color: var(--color-gray-400);
+}
+
+/* --- Download Document Button (reuse from BatchComparison) --- */
+.btn-download-doc {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 7px 16px;
+    border: none;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, #059669, #10b981);
+    color: white;
+    font-size: var(--font-size-sm);
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    white-space: nowrap;
+    box-shadow: 0 2px 8px rgba(5, 150, 105, 0.25);
+}
+
+.btn-download-doc:hover {
+    background: linear-gradient(135deg, #047857, #059669);
+    box-shadow: 0 4px 14px rgba(5, 150, 105, 0.35);
+    transform: translateY(-1px);
+}
+
+/* --- Responsive --- */
+@media (max-width: 1024px) {
+    .tp-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .tp-podium {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 640px) {
+    .tp-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .tp-filters {
+        padding: var(--space-4);
+    }
+}
